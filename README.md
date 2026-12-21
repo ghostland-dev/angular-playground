@@ -1,11 +1,16 @@
-# Angular Playground
+# Angular playground
 
-Angular experiments, starting with a PrimeNG landing page.
+First exercises with Angular: a page that lists courses from a component.
+
+**[Open the live demo](https://ghostland-dev.github.io/angular-playground/)**
+
+![Screenshot of Angular playground](docs/screenshot.png)
 
 ## Features
 
-- Angular + PrimeNG
-- Karma/Jasmine test setup
+- Course cards built with a reusable component
+- PrimeNG widgets
+- Unit tests with Karma and Jasmine
 
 ## Tech stack
 

@@ -18,7 +18,7 @@ export class CourseComponent {
     niveau : this.niveaux[1]
   },
   {
-    image :"https://www.filepicker.io/api/file/4C6yPDywSUeWYLyg1h9G",
+    image :"assets/react.svg",
     titre :"React - Partie 01 - Fondamentaux de Angular.",
     description:"",
     duree : 2.5,
